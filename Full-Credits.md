@@ -1,5 +1,3 @@
-# Full modlist / Credits
-
 Modpack curated, configured & managed by [Allexio](https://modrinth.com/user/allexio).
 Many thanks to [Comp500](https://modrinth.com/user/comp500) for the [Packwiz](https://packwiz.infra.link/) utility !
 
@@ -7,23 +5,23 @@ Format:
 - [Mod name] (author name) one-line description of the mod
   - _Any modification of default settings or warnings about the specific mod._
 
-## Additional Content / Features
+# Additional Content / Features
 
-### Create & Friends
+## Create & Friends
 
 - [Create Fabric](https://modrinth.com/mod/create-fabric) ([tropheusj](https://modrinth.com/user/tropheusj)) is the fabric port of the [Create](https://modrinth.com/mod/create) mod we all know and love.
 - [Create Slice & Dice](https://modrinth.com/mod/slice-and-dice) ([Possible_Triangle](https://modrinth.com/user/possible_triangle)) adds a way to make [Farmer's Delight](https://modrinth.com/mod/farmers-delight-fabric) recipes with [Create](https://modrinth.com/mod/create-fabric) automation. Also sprinklers.
 - [Create: Steam 'n' Rails](https://modrinth.com/mod/create-steam-n-rails) ([IThundxr](https://modrinth.com/user/IThundxr)) adds a cool new monorail system and many other enhancements to the [Create](https://modrinth.com/mod/create-fabric) rail system.
 - [Create Enchantment Industry Fabric](https://modrinth.com/mod/create-enchantment-industry-fabric) ([MarbleGateKeeper](https://modrinth.com/user/MarbleGateKeeper))
 
-### Storage
+## Storage
 
 - [Iron Chest](https://modrinth.com/mod/cyberanner-ironchest) ([Cyberanner](https://modrinth.com/user/cyberanner)) adds extra variants of chests that hold more items.
   - _Be warned, they will become normal chest size when placing them on moving contraptions._
 - [Extended Drawers](https://modrinth.com/mod/extended-drawers/) ([MattiDragon](https://modrinth.com/user/MattiDragon)) allows you to automate item storage using chest groups.
   - _Increased base drawer capacity from 1024 to 2048._
 
-### New blocks / items
+## New blocks / items
 
 - [Chipped](https://modrinth.com/mod/chipped) ([Terrarium](https://modrinth.com/user/Terrarium)) adds cosmetic variants of many block types, each craftable with their own crafting table.
 - [Farmer's Delight](https://modrinth.com/mod/farmers-delight-fabric) ([Zifiv](https://modrinth.com/user/Zifiv)) adds new crafting recipes for different kinds of food
@@ -33,7 +31,7 @@ Format:
   - _Made it so players start with this in their inventory._
 - [Portal Linking Compass](https://modrinth.com/mod/portal-linking-compass) ([Maxoduke](https://modrinth.com/user/Maxoduke)) adds a compass to help with nether portal linking.
 
-### Social
+## Social
 
 - [plasmo-voice](https://modrinth.com/plugin/plasmo-voice) ([kpids](https://modrinth.com/user/kpids)) adds a really cool and customisable voice chat to the game.
   - _Disabled the default `M` keybinding for muting so it doesn't conflict with the map. Feel free to rebind this as you want._
@@ -45,14 +43,14 @@ Format:
 - [Music Maker Mod](https://modrinth.com/mod/music-maker-mod) ([xerca](https://modrinth.com/user/xerca)) adds musical instruments that can be manually played or fed user-creatable scores to play automatically. You can even plug in a keyboard to your computer and play the instruments directly.
 - [Joy of Painting](https://modrinth.com/mod/joy-of-painting) ([xerca](https://modrinth.com/user/xerca)) adds canvases that players can paint on. Share your creativity with others in brand new ways :)
 
-### Sound
+## Sound
 
 - [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) ([henkelmax](https://modrinth.com/user/henkelmax)) adds sound reverb, blocks block sound.
   - _There is currently a known issue where sound is not heard underwater._
 - [Presence Footsteps](https://modrinth.com/mod/presence-footsteps) ([Sollace](https://modrinth.com/user/Sollace)) better footsteps sounds that depend on what you walk on.
   - _Default volume lowered because it was drowning out other sounds. Can be modified client-side._
 
-### Extra functionality
+## Extra functionality
 
 - [Mine Treasure](https://modrinth.com/datapack/mine-treasure) ([Frozytime](https://modrinth.com/user/Frozytime)) gives you treasure randomly when you mine.
 - [Fabric Waystones](https://modrinth.com/mod/fwaystones) ([LordDeatHunter](https://modrinth.com/user/LordDeatHunter)) adds waystones to the game that allow you to teleport in between them.
@@ -60,27 +58,27 @@ Format:
   - _They cost a number of levels to teleport to stop people from abusing this system and instead creating comprehensive railway systems._
 - [Armourer's Workshop](https://modrinth.com/mod/armourers-workshop) ([SAGESSE-CN](https://modrinth.com/user/SAGESSE-CN)) lets users make custom armors.
 
-## World Generation / New Structures
+# World Generation / New Structures
 
-### Biomes
+## Biomes
 
 - [Terralith](https://modrinth.com/mod/terralith) ([Stardust Labs](https://modrinth.com/organization/stardust-labs)) adds biomes to the overworld.
 - [Remove Terralith Intro Message](https://modrinth.com/datapack/remove-terralith-intro-message) ([Stardust Labs](https://modrinth.com/organization/stardust-labs)) removes th- just read the mod's name.
 - [Incendium](https://modrinth.com/mod/incendium) ([Stardust Labs](https://modrinth.com/organization/stardust-labs)) adds biomes to the nether.
 - [Nullscape](https://modrinth.com/mod/nullscape) ([Stardust Labs](https://modrinth.com/organization/stardust-labs)) adds biomes to the end.
 
-### Structures
+## Structures
 
 - [ChoiceTheorem's Overhauled Village](https://modrinth.com/mod/ct-overhaul-village) ([ChoiceTheorem](https://modrinth.com/user/ChoiceTheorem)) adds structures.
 - [CTOV - Farmer Delight Compat](https://modrinth.com/datapack/ctov-farmers-delight-compat) ([ChoiceTheorem](https://modrinth.com/user/ChoiceTheorem)) compat patch so CTOV structures include some [Farmer's Delight](https://modrinth.com/mod/farmers-delight-fabric) plants.
 - [Repurposed Structures - Fabric](https://modrinth.com/mod/repurposed-structures-fabric) ([TelepathicGrunt](https://modrinth.com/user/TelepathicGrunt)) adds structures.
 - [Legacies and Legends](https://modrinth.com/mod/legacies-and-legends) ([Rebel459](https://modrinth.com/user/Rebel459)) adds structures, soundtracks, lore notes.
 
-### Worldgen
+## Worldgen
 
 - [Tectonic](https://modrinth.com/datapack/tectonic) ([Apollo](https://modrinth.com/user/Apollo)) overhauls terrain generation to add cool caves, cliffs and neat little (or big) things
 
-## Quality of Life
+# Quality of Life
 
 - [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) ([TheXaero](https://modrinth.com/user/thexaero)) adds a world map, accessible by pressing the `M` key.
 - [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) ([TheXaero](https://modrinth.com/user/thexaero)) adds the ability to add waypoints and see monsters and mobs on the map.
@@ -128,7 +126,7 @@ Format:
 - [Jade](https://modrinth.com/mod/jade) ([Snownee](https://modrinth.com/user/Snownee)) tells you what the hell you're looking at. Also more information than you would otherwise know.
 - [Better Ping Display [Fabric]](https://modrinth.com/mod/better-ping-display-fabric) ([vladmarica](https://modrinth.com/user/vladmarica)) adds a numerical ping indicator for players in the tab menu.
 
-## Performance
+# Performance
 
 - [Sodium](https://modrinth.com/mod/sodium) ([Jellysquid3](https://modrinth.com/user/jellysquid3))
 - [Lithium](https://modrinth.com/mod/lithium) ([Jellysquid3](https://modrinth.com/user/jellysquid3))
@@ -140,7 +138,7 @@ Format:
 - [Concurrent Chunk Management Engine (Fabric)](https://modrinth.com/mod/c2me-fabric) ([ishland](https://modrinth.com/user/ishland)) allows better chunk performance.
 - [Krypton](https://modrinth.com/mod/krypton) ([astei](https://modrinth.com/user/astei)) adds server performance improvements.
 
-## Graphical Additions
+# Graphical Additions
 
 - [More Mobs](https://modrinth.com/datapack/more-mobs) ([Tschipcraft](https://modrinth.com/user/Tschipcraft)) adds custom head variants for common mobs. All immersive and cosmetic-only.
 - [Spawn Animations](https://modrinth.com/datapack/spawn-animations) ([Tschipcraft](https://modrinth.com/user/Tschipcraft)) adds cool mob spawn animations when they spawn. Imagine a zombie digging out of the dirt. 
@@ -156,7 +154,7 @@ Format:
 - [cat_jam](https://modrinth.com/mod/cat_jam) ([shmove](https://modrinth.com/user/shmove)) makes cats nod their head to the music of jukeboxes.
 - [FootprintParticle](https://modrinth.com/mod/footprintparticle) ([Rivmun](https://modrinth.com/user/Rivmun)) adds footprint particles when you walk on stuff.
 
-## Modding Utilities / Libraries
+# Modding Utilities / Libraries
 Don't ask me what any of these do. They're most likely here because they're needed for other things.
 - [Appleskin](https://modrinth.com/mod/appleskin) ([Squeek502](https://modrinth.com/user/squeek502))
 - [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) ([modmuss50](https://modrinth.com/user/modmuss50))
