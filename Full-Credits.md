@@ -25,8 +25,6 @@ Format:
 
 - [Chipped](https://modrinth.com/mod/chipped) ([Terrarium](https://modrinth.com/user/Terrarium)) adds cosmetic variants of many block types, each craftable with their own crafting table.
 - [Farmer's Delight](https://modrinth.com/mod/farmers-delight-fabric) ([Zifiv](https://modrinth.com/user/Zifiv)) adds new crafting recipes for different kinds of food
-- [Supplementaries](https://modrinth.com/mod/supplementaries) ([MehVahdJukaar](https://modrinth.com/user/MehVahdJukaar)) adds many items, blocks, and mechanics associated with them. Mostly cosmetic, but some really neat useful blocks as well.
-- [Randomium Ore](https://modrinth.com/mod/randomium-ore) ([MehVahdJukaar](https://modrinth.com/user/MehVahdJukaar)) adds a new ore called randomium that can give you ANY obtainable block in the game, mods included.
 - [Nature's Compass](https://modrinth.com/mod/natures-compass) ([Chaosyr](https://modrinth.com/user/Chaosyr)) adds a compass to help players find the biomes they want.
   - _Made it so players start with this in their inventory._
 - [Portal Linking Compass](https://modrinth.com/mod/portal-linking-compass) ([Maxoduke](https://modrinth.com/user/Maxoduke)) adds a compass to help with nether portal linking.
