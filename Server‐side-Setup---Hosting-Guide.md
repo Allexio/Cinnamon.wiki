@@ -43,7 +43,7 @@ services:
 
 _Let's go through this line by line:_
 
--`image: itzg/minecraft-server` - The docker image I am using, I use ITZG's image, which I really recommend, you can find documentation on it [here](https://docker-minecraft-server.readthedocs.io/en/latest/).
+- `image: itzg/minecraft-server` - The docker image I am using, I use ITZG's image, which I really recommend, you can find documentation on it [here](https://docker-minecraft-server.readthedocs.io/en/latest/).
 - `25565:25565` - This is for the game's port. If you are using a custom port you will need to update this line to reflect this.
 - `24454:24454/udp` - This is for the voice chat mod. You can change the port to use in the mod's config file, just don't forget to change it here as well.
 - `EULA: "TRUE"` - You accept the Minecraft EULA
