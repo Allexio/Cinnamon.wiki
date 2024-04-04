@@ -24,7 +24,7 @@ You can place waypoints either in the world or on the map by pressing `B`
 
 # Better F3
 
-I wanted better F3 to allow for a condensed reading of the F3 options so I disabled quite a few metrics to keep it clean.
+I wanted better F3 to allow for a condensed reading of the main F3 metrics so I disabled quite a few lines to keep it clean.
 
 You are of course free to re-enable some (or all) of them.
 
