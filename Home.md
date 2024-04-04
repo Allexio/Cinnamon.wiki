@@ -6,6 +6,6 @@ I hope you can find all the info you need to get started with this modpack here 
 [![player-guide](https://github.com/Allexio/create-plus/blob/main/assets/player-guide-thumbnail.png?raw=true)](player-guide)
 
 <p float="left">
-  <img src="https://github.com/Allexio/create-plus/blob/main/assets/server-setup-thumbnail.png" alt="server setup" width="50%" />
-  <img src="https://github.com/Allexio/create-plus/blob/main/assets/player-guide-thumbnail.png" alt="player guide" width="50%" />
+  <img src="https://github.com/Allexio/create-plus/blob/main/assets/server-setup-thumbnail.png" alt="server setup" width="49%" />
+  <img src="https://github.com/Allexio/create-plus/blob/main/assets/player-guide-thumbnail.png" alt="player guide" width="49%" />
 </p>
