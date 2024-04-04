@@ -12,9 +12,20 @@ By default there are two "ranges" of loudness for when you speak (think of it as
 # Map & Minimap
 This server uses Xaero's map & minimap combo.
 
-By default, the minimap is disabled because I feel like it detracts from the vanilla experience too much.
-You can still access the full map by pressing `M` and clients can re-enable the minimap individually.
+For balancing and immersion purposes:
+- The minimap is disabled by default
+- Entities other than players are hidden
+Players:
+- Can access the full map by pressing `M`
+- Can re-enable the minimap in their mod options
+- Can re-enable entities in their mod options
 You can place waypoints either in the world or on the map by pressing `B`
+
+# Better F3
+
+I wanted better F3 to allow for a condensed reading of the F3 options so I disabled quite a few metrics to keep it clean.
+
+You are of course free to re-enable some (or all) of them.
 
 # Keybindings
 
@@ -23,3 +34,4 @@ Default vanilla keybindings remain unchanged, however multiple mods add some ext
 - `K` brings up the skills menu
 - `V` changes the voice chat range (from 8 to 64 and back)
 - `B` places a waypoint (can be used from the map menu and outside of it)
+
