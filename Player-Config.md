@@ -28,11 +28,14 @@ I wanted better F3 to allow for a condensed reading of the F3 options so I disab
 
 You are of course free to re-enable some (or all) of them.
 
-# Keybindings
+# New Keybindings
 
 Default vanilla keybindings remain unchanged, however multiple mods add some extra keybindings that are worth knowing:
+
 - `M` brings up the map
 - `K` brings up the skills menu
 - `V` changes the voice chat range (from 8 to 64 and back)
 - `B` places a waypoint (can be used from the map menu and outside of it)
-
+- `R` perform a combat roll
+- `J` brings up the menu to hide parts (or all) of your armour
+- `C` shows you the chunks you are currently loading (via a chunk loader)
