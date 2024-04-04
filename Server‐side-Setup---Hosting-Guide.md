@@ -28,6 +28,12 @@ services:
       TYPE: MODRINTH
       MODRINTH_LOADER: FABRIC
       OPS: "[REPLACE WITH LIST OF OPS]"
+      RCON_CMDS_STARTUP: |
+        gamerule keepInventory true
+        function mt:settings/enadis_sound
+        function mt:settings/rare
+        function mt:settings/disable_c
+        function mt:settings/low_prog
       MEMORY: "5G"
       MODRINTH_PROJECT: allexio-create+
       MODRINTH_VERSION: 1.0.0
@@ -51,6 +57,12 @@ _Let's go through this line by line:_
 - `TYPE: MODRINTH` - I host my modpack on Modrinth
 - `MODRINTH_LOADER: FABRIC` - It is a Fabric-powered modpack
 - `OPS: "[REPLACE WITH LIST OF OPS]"` - You can insert a list of OPS here, or remove the line entirely and simply add OPS in game through the `/op` command
+- `RCON_CMDS_STARTUP:` - Commands that must be run on server startup
+  - `gamerule keepInventory true` - This is so that the `Vanilla Refresh` death mechanic works
+  - `function mt:settings/enadis_sound` - Disable the global sounds from legendary `Mine Treasure` chests
+  - `function mt:settings/rare` - Make `Mine Treasure` chests spawn at the lowest chance
+  - `function mt:settings/disable_c` - Disable `Mine Treasure` common chests (this is to avoid spam - even on lowest chance they are too common)
+  - `function mt:settings/low_prog` - Make the loot progression for `Mine Treasure` slower
 - `MEMORY: "5G"` The amount of memory you are allocating to your minecraft server, this will mostly depend on the number of players you have. This modpack was tested to run very well with 10-20 players with 5GB provided.
 - `MODRINTH_PROJECT: allexio-create+` - The ID of the modpack you want to use
 - `MODRINTH_VERSION: 1.0.0` - The version of the modpack you want to use - **don't forget to update this**
@@ -59,8 +71,12 @@ _Let's go through this line by line:_
 ## Running the server
 
 1. Copy the above contents into a file named `compose.yml`
-2. Make sure you are in the same directory as your file
-3. Run the following command: `docker compose up -d` (the -d is to run it in the background)
+2. Modify the contents as needed:
+  - Update (or remove) the OP list
+  - Update (or remove) the whitelist
+  - Change the modpack version (if needed)
+3. Make sure you are in the same directory as your file
+4. Run the following command: `docker compose up -d` (the -d is to run it in the background)
 
 ... and you should be good to go!
 
