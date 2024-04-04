@@ -92,8 +92,7 @@ _Let's go through this line by line:_
 
 When you run the server for the first time, if you want to use the soul link part of [Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh) (which I strongly recommend), you will have to:
 1. Use the `/gamerule keepinventory` command from within the game (needs OP powers)
-2. Run the `/function vanillarefresh:settings` command from within the game and navigate to the soul link feature and enable it.
-
-I also strongly recommend you lower the amounts of `Mine Treasure` chests that spawn.
-I personally completely remove common chests and set the probability of finding a chest to the minimum value.
-This can be done by running the `/function mt:settings` command from within the game.
+2. Use the `/function mt:settings` command to:
+     - lower the amounts of `Mine Treasure` chests that spawn.
+     - completely remove common chests
+     - set the probability of finding a chest to the minimum value.
