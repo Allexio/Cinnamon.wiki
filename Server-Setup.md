@@ -9,9 +9,9 @@ On windows, you will have to download it separately.
 I recommend using docker via [itzg's Minecraft docker image](https://github.com/itzg/docker-minecraft-server).
 
 This setup guide assumes that you have:
-[x] Docker
-[x] Dockerfile (docker compose) functionality (they may be separate installs)
-[x] Access to your server via ssh or any kind of CLI (command line interface)
+- [ ] [Docker](https://docs.docker.com/get-docker/)
+- [ ] Dockerfile (docker compose) functionality (they may be separate installs)
+- [ ] Access to your server via ssh or any kind of CLI (command line interface)
 
 ## Dockerfile (docker compose)
 
