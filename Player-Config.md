@@ -15,6 +15,7 @@ This server uses Xaero's map & minimap combo.
 For balancing and immersion purposes:
 - The minimap is disabled by default
 - Entities other than players are hidden
+
 Players:
 - Can access the full map by pressing `M`
 - Can re-enable the minimap in their mod options
