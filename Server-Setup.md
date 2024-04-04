@@ -64,7 +64,7 @@ _Let's go through this line by line:_
 - `OPS: "[REPLACE WITH LIST OF OPS]"` - You can insert a list of OPS here, or remove the line entirely and simply add OPS in game through the `/op` command
 - `WHITELIST: [REPLACE WITH LIST OF WHITELISTED USERS]` - You can insert a list of players that will be allowed on your server here. Alternatively if you want to host a public server just remove this line.
 - `RCON_CMDS_STARTUP:` - Commands that must be run on server startup
-  - `gamerule keepInventory true` - This is so that the `Vanilla Refresh` death mechanic works
+  - `gamerule keepInventory true` - This is so that the `Vanilla Refresh` soul links mechanic works
   - `function mt:settings/enadis_sound` - Disable the global sounds from legendary `Mine Treasure` chests
   - `function mt:settings/rare` - Make `Mine Treasure` chests spawn at the lowest chance
   - `function mt:settings/disable_c` - Disable `Mine Treasure` common chests (this is to avoid spam - even on lowest chance they are too common)
@@ -87,6 +87,8 @@ _Let's go through this line by line:_
 ... and you should be good to go!
 
 ## First time run of the server
+
+**You can skip this section if you used the dockerfile with the commands included**
 
 When you run the server for the first time, if you want to use the soul link part of [Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh) (which I strongly recommend), you will have to:
 1. Use the `/gamerule keepinventory` command from within the game (needs OP powers)
