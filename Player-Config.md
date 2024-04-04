@@ -30,12 +30,14 @@ You are of course free to re-enable some (or all) of them.
 
 # New Keybindings
 
-Default vanilla keybindings remain unchanged, however multiple mods add some extra keybindings that are worth knowing:
-
-- `M` brings up the map
-- `K` brings up the skills menu
-- `V` changes the voice chat range (from 8 to 64 and back)
-- `B` places a waypoint (can be used from the map menu and outside of it)
-- `R` perform a combat roll
-- `J` brings up the menu to hide parts (or all) of your armour
-- `C` shows you the chunks you are currently loading (via a chunk loader)
+Default vanilla keybindings remain unchanged (except for shader reloading), however multiple mods add some extra keybindings that are worth knowing:
+- `Y` reloads **shaders**
+- `M` brings up the **map**
+- `K` brings up the **skills** menu
+- `V` changes the **voice chat** range (from 8 to 64 and back)
+- `N` brings up the **voice chat** configuration screen
+- `B` places a **waypoint** (can be used from the map menu and outside of it)
+- `R` perform a **combat roll**
+- `J` brings up the menu to **hide** parts (or all) of your **armour**
+- `C` shows you the **chunks** you are currently **loading** (via a chunk loader)
+- `Z` allows you to **zoom**
