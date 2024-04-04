@@ -3,7 +3,7 @@ This is a page where I explain some ways players on the server can customise the
 # Voice Chat
 This is a voice chat enabled server, using the [Plasmo Voice](https://modrinth.com/plugin/plasmo-voice) mod (alongside its compatibility patch for Sound Physics Remastered).
 
-The default option is voice activation. This can be changed by pressing the `#`(UK) / `\`(US) key and setting it up as you want.
+The default option is voice activation. This can be changed by pressing the `N` key and setting it up as you want.
 
 By default there are two "ranges" of loudness for when you speak (think of it as screaming or whispering)
 - 8 blocks (for whispering to someone without others hearing)
