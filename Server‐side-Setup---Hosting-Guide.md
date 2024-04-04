@@ -28,6 +28,7 @@ services:
       TYPE: MODRINTH
       MODRINTH_LOADER: FABRIC
       OPS: "[REPLACE WITH LIST OF OPS]"
+      WHITELIST: "[REPLACE WITH LIST OF PLAYERS]"
       RCON_CMDS_STARTUP: |
         gamerule keepInventory true
         function mt:settings/enadis_sound
@@ -57,6 +58,7 @@ _Let's go through this line by line:_
 - `TYPE: MODRINTH` - I host my modpack on Modrinth
 - `MODRINTH_LOADER: FABRIC` - It is a Fabric-powered modpack
 - `OPS: "[REPLACE WITH LIST OF OPS]"` - You can insert a list of OPS here, or remove the line entirely and simply add OPS in game through the `/op` command
+- `WHITELIST: [REPLACE WITH LIST OF WHITELISTED USERS]` - You can insert a list of players that will be allowed on your server here. Alternatively if you want to host a public server just remove this line.
 - `RCON_CMDS_STARTUP:` - Commands that must be run on server startup
   - `gamerule keepInventory true` - This is so that the `Vanilla Refresh` death mechanic works
   - `function mt:settings/enadis_sound` - Disable the global sounds from legendary `Mine Treasure` chests
@@ -72,9 +74,9 @@ _Let's go through this line by line:_
 
 1. Copy the above contents into a file named `compose.yml`
 2. Modify the contents as needed:
-  - Update (or remove) the OP list
-  - Update (or remove) the whitelist
-  - Change the modpack version (if needed)
+    - Update (or remove) the OP list
+    - Update (or remove) the whitelist
+    - Change the modpack version (if needed)
 3. Make sure you are in the same directory as your file
 4. Run the following command: `docker compose up -d` (the -d is to run it in the background)
 
