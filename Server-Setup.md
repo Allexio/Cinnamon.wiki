@@ -1,4 +1,4 @@
-## Booting up the server (using docker)
+## Prerequisites
 
 Docker is a neat utility that allows you to run instanced servers for anything you want.
 This allows you to then manage your instance very easily.
@@ -8,10 +8,14 @@ On windows, you will have to download it separately.
 
 I recommend using docker via [itzg's Minecraft docker image](https://github.com/itzg/docker-minecraft-server).
 
+This setup guide assumes that you have:
+[x] Docker
+[x] Dockerfile (docker compose) functionality (they may be separate installs)
+[x] Access to your server via ssh or any kind of CLI (command line interface)
+
 ## Dockerfile (docker compose)
 
 Here is an example dockerfile that should work out of the box:
-(Don't forget to update the modpack server version) 
 
 ```docker
 version: "3"
@@ -27,8 +31,8 @@ services:
       VERSION: "1.20.1"
       TYPE: MODRINTH
       MODRINTH_LOADER: FABRIC
-      OPS: "[REPLACE WITH LIST OF OPS]"
-      WHITELIST: "[REPLACE WITH LIST OF PLAYERS]"
+      OPS: "[REPLACE WITH LIST OF OPS]" # update this or remove it if you do not want to manage OPs via the Dockerfile
+      WHITELIST: "[REPLACE WITH LIST OF PLAYERS]" # update this or remove it if you want your server to be public
       RCON_CMDS_STARTUP: |
         gamerule keepInventory true
         function mt:settings/enadis_sound
