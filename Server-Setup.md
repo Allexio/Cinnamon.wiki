@@ -90,8 +90,8 @@ _Let's go through this line by line:_
 
 **You can skip this section if you used the dockerfile with the commands included**
 
-When you run the server for the first time, if you want to use the soul link part of [Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh) (which I strongly recommend), you will have to:
-1. Use the `/gamerule keepinventory` command from within the game (needs OP powers)
+When you run the server for the first time, I strongly recommend you:
+1. Use the `/gamerule keepinventory` command to enable [Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh)'s soul links feature
 2. Use the `/function mt:settings` command to:
      - lower the amounts of `Mine Treasure` chests that spawn.
      - completely remove common chests
