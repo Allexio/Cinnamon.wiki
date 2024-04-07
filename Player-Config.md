@@ -1,5 +1,19 @@
 This is a page where I explain some ways players on the server can customise their experience as they see fit.
 
+# New Keybindings
+
+Default vanilla keybindings remain unchanged (except for shader reloading), however multiple mods add some extra keybindings that are worth knowing:
+- `Y` reloads **shaders**
+- `M` brings up the **map**
+- `K` brings up the **skills** menu
+- `V` changes the **voice chat** range (from 8 to 64 and back)
+- `N` brings up the **voice chat** configuration screen
+- `B` places a **waypoint** (can be used from the map menu and outside of it)
+- `R` perform a **combat roll**
+- `J` brings up the menu to **hide** parts (or all) of your **armour**
+- `C` shows you the **chunks** you are currently **loading** (via a chunk loader)
+- `Z` allows you to **zoom**
+
 # Voice Chat
 This is a voice chat enabled server, using the [Plasmo Voice](https://modrinth.com/plugin/plasmo-voice) mod (alongside its compatibility patch for Sound Physics Remastered).
 
@@ -28,16 +42,3 @@ I wanted better F3 to allow for a condensed reading of the main F3 metrics so I 
 
 You are of course free to re-enable some (or all) of them.
 
-# New Keybindings
-
-Default vanilla keybindings remain unchanged (except for shader reloading), however multiple mods add some extra keybindings that are worth knowing:
-- `Y` reloads **shaders**
-- `M` brings up the **map**
-- `K` brings up the **skills** menu
-- `V` changes the **voice chat** range (from 8 to 64 and back)
-- `N` brings up the **voice chat** configuration screen
-- `B` places a **waypoint** (can be used from the map menu and outside of it)
-- `R` perform a **combat roll**
-- `J` brings up the menu to **hide** parts (or all) of your **armour**
-- `C` shows you the **chunks** you are currently **loading** (via a chunk loader)
-- `Z` allows you to **zoom**
