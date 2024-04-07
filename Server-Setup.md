@@ -17,7 +17,7 @@ This setup guide assumes that you have:
 
 Here is an example dockerfile that should work out of the box:
 
-```docker
+```Dockerfile
 version: "3"
 
 services:
