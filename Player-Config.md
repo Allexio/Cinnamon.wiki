@@ -14,6 +14,23 @@ Default vanilla keybindings remain unchanged (except for shader reloading), howe
 - `C` shows you the **chunks** you are currently **loading** (via a chunk loader)
 - `Z` allows you to **zoom**
 
+# Default configurations and mod menu
+
+This modpack comes with a significant amount of pre-configured client-side mod to make the experience of players as seamless as possible.
+All client-side mods can of course be configured by players, either:
+- manually by copying your own config files for the respective mods (especially useful when updating the modpack if you want to keep your settings)
+or
+- by using the in-game mod manager as shown below:
+
+![image](https://github.com/Allexio/Cinnamon/assets/59694328/45ddebad-41a4-41b0-9c2a-c32604a5fb41)
+
+
+Once you find the mod you want to configure you can click on its icon to configure it (the icon should show some settings sliders when you mouse over it if the mod is configurable)
+
+
+![image](https://github.com/Allexio/Cinnamon/assets/59694328/dd0f3cac-2e5d-4183-a1db-aee9b9fde1fd)
+
+
 # Voice Chat
 This is a voice chat enabled server, using the [Plasmo Voice](https://modrinth.com/plugin/plasmo-voice) mod (alongside its compatibility patch for Sound Physics Remastered).
 
