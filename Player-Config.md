@@ -4,7 +4,7 @@ This is a page where I explain some ways players on the server can customise the
 
 Default vanilla keybindings remain unchanged (except for shader reloading), however multiple mods add some extra keybindings that are worth knowing:
 - `Y` reloads **shaders**
-- `M` brings up the **map**
+- `M` brings up the **[map](https://github.com/Allexio/Cinnamon/wiki/Player-Config#map--minimap)**
 - `K` brings up the **skills** menu
 - `V` changes the **voice chat** range (from 8 to 64 and back)
 - `N` brings up the **voice chat** configuration screen
