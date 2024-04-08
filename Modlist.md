@@ -28,6 +28,7 @@ Format:
 - [Nature's Compass](https://modrinth.com/mod/natures-compass) ([Chaosyr](https://modrinth.com/user/Chaosyr)) adds a compass to help players find the biomes they want.
   - _Made it so players start with this in their inventory._
 - [Portal Linking Compass](https://modrinth.com/mod/portal-linking-compass) ([Maxoduke](https://modrinth.com/user/Maxoduke)) adds a compass to help with nether portal linking.
+- [Gliders](https://modrinth.com/mod/gliders) ([Jeryn](https://modrinth.com/user/Jeryn)) adds gliders to glide from the top of towers of the wild. And save you from untimely death.
 
 ## Social
 
@@ -47,6 +48,7 @@ Format:
 ## Extra functionality
 
 - [Mine Treasure](https://modrinth.com/datapack/mine-treasure) ([Frozytime](https://modrinth.com/user/Frozytime)) gives you treasure randomly when you mine.
+  - _I strongly recommend you follow the server setup guide to configure this mod._
 - [Fabric Waystones](https://modrinth.com/mod/fwaystones) ([LordDeatHunter](https://modrinth.com/user/LordDeatHunter)) adds waystones to the game that allow you to teleport in between them.
   - _These are unbreakable and cannot be crafted._
   - _They cost a number of levels to teleport to stop people from abusing this system and instead creating comprehensive railway systems._
@@ -74,6 +76,8 @@ Format:
    - [Strongholds](https://modrinth.com/mod/yungs-better-strongholds)
    - [Desert Temples](https://modrinth.com/mod/yungs-better-desert-temples)
    - [Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples)
+- [Tidal Towns](https://modrinth.com/datapack/tidal-towns) ([joshieman](https://modrinth.com/user/joshieman)) adds towns on the ocean
+- [Towers of the Wild](https://modrinth.com/datapack/towers-of-the-wild-reworked) ([xPand4B](https://modrinth.com/user/xPand4B)) adds breath of the wild-style towers to the world with waystones on top
 
 ## Worldgen
 
