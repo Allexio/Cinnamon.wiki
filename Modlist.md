@@ -29,6 +29,8 @@ Format:
   - _Made it so players start with this in their inventory._
 - [Portal Linking Compass](https://modrinth.com/mod/portal-linking-compass) ([Maxoduke](https://modrinth.com/user/Maxoduke)) adds a compass to help with nether portal linking.
 - [Gliders](https://modrinth.com/mod/gliders) ([Jeryn](https://modrinth.com/user/Jeryn)) adds gliders to glide from the top of towers of the wild. And save you from untimely death.
+- [Trinkets](https://modrinth.com/mod/trinkets) ([Emi](https://modrinth.com/user/Emi)) adds extra slots to add stuff in
+- [Jewerly](https://modrinth.com/mod/jewelry) ([ZsoltMolnarrr](https://modrinth.com/user/ZsoltMolnarrr)) adds jewelry to slot into your brand new trinket slots
 
 ## Social
 
@@ -39,6 +41,14 @@ Format:
 - [Sit](https://modrinth.com/mod/bl4cks-sit) ([bl4ckscor3](https://modrinth.com/user/bl4ckscor3)) allows you to sit on slabs.
 - [Music Maker Mod](https://modrinth.com/mod/music-maker-mod) ([xerca](https://modrinth.com/user/xerca)) adds musical instruments that can be manually played or fed user-creatable scores to play automatically. You can even plug in a keyboard to your computer and play the instruments directly.
 - [Joy of Painting](https://modrinth.com/mod/joy-of-painting) ([xerca](https://modrinth.com/user/xerca)) adds canvases that players can paint on. Share your creativity with others in brand new ways :)
+
+## Combat
+
+- [Better Combat](https://modrinth.com/mod/better-combat) ([ZsoltMolnarrr](https://modrinth.com/user/ZsoltMolnarrr)) overhauls combat and combat animations
+- [Combat Roll](https://modrinth.com/mod/combat-roll) ([ZsoltMolnarrr](https://modrinth.com/user/ZsoltMolnarrr))
+- [Wizards](https://modrinth.com/mod/wizards) ([ZsoltMolnarrr](https://modrinth.com/user/ZsoltMolnarrr)) adds wizard style spells and items
+- [Paladins & Priests](https://modrinth.com/mod/paladins-and-priests) ([ZsoltMolnarrr](https://modrinth.com/user/ZsoltMolnarrr)) adds paladin & priest style spells and items
+- [Archers](https://modrinth.com/mod/archers) ([ZsoltMolnarrr](https://modrinth.com/user/ZsoltMolnarrr)) adds brand new weapons, items and mechanics related to archery
 
 ## Sound
 
@@ -52,6 +62,7 @@ Format:
 - [Fabric Waystones](https://modrinth.com/mod/fwaystones) ([LordDeatHunter](https://modrinth.com/user/LordDeatHunter)) adds waystones to the game that allow you to teleport in between them.
   - _These are unbreakable and cannot be crafted._
   - _They cost a number of levels to teleport to stop people from abusing this system and instead creating comprehensive railway systems._
+- [Pufferfish's Skills](https://modrinth.com/mod/skills) adds a whole new way to earn experience and earn skills to get progressively stronger and fight mightier foes
 
 # World Generation / New Structures
 
@@ -78,6 +89,7 @@ Format:
    - [Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples)
 - [Tidal Towns](https://modrinth.com/datapack/tidal-towns) ([joshieman](https://modrinth.com/user/joshieman)) adds towns on the ocean
 - [Towers of the Wild](https://modrinth.com/datapack/towers-of-the-wild-reworked) ([xPand4B](https://modrinth.com/user/xPand4B)) adds breath of the wild-style towers to the world with waystones on top
+- [Gazebos](https://modrinth.com/mod/gazebos) ([ZsoltMolnarrr](https://modrinth.com/user/ZsoltMolnarrr)) adds Gazebos with RPG series spells
 
 ## Worldgen
 
