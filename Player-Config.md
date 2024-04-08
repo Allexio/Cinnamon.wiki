@@ -40,6 +40,16 @@ By default there are two "ranges" of loudness for when you speak (think of it as
 - 8 blocks (for whispering to someone without others hearing)
 - 64 blocks (for talking to people comfortably on the server without having to stick to them like glue)
 
+# Shaders & Performance
+
+This modpack comes with many performance improvement mods.
+Additionally, it comes included with shaders, which are enabled by default.
+
+The settings on those shaders should be low enough that most low-medium end machines should have no problem getting 40 FPS at 1080p minimum.
+If your machine could barely run Minecraft in the first place and/or you see your frames dipping, you are of course welcome to either:
+- Lower the shader graphics settings (you can use the shader's setting presets for this if you don't want to tinker around too much)
+- Disable shaders entirely (which should give you a significant performance boost)
+
 # Map & Minimap
 This server uses Xaero's map & minimap combo.
 
