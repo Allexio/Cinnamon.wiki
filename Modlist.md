@@ -73,6 +73,7 @@ Format:
    - [Nether Fortresses](https://modrinth.com/mod/yungs-better-nether-fortresses)
    - [Strongholds](https://modrinth.com/mod/yungs-better-strongholds)
    - [Desert Temples](https://modrinth.com/mod/yungs-better-desert-temples)
+   - [Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples)
 
 ## Worldgen
 
