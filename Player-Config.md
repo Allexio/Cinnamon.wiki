@@ -40,6 +40,8 @@ By default there are two "ranges" of loudness for when you speak (think of it as
 - 8 blocks (for whispering to someone without others hearing)
 - 64 blocks (for talking to people comfortably on the server without having to stick to them like glue)
 
+You can switch between these two ranges by pressing `V` at any time.
+
 # Shaders & Performance
 
 This modpack comes with many performance improvement mods.
