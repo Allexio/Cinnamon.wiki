@@ -50,6 +50,12 @@ If your machine could barely run Minecraft in the first place and/or you see you
 - Lower the shader graphics settings (you can use the shader's setting presets for this if you don't want to tinker around too much)
 - Disable shaders entirely (which should give you a significant performance boost)
 
+# Dark UI
+The default UI is in dark mode, if you prefer the old vanilla colours, feel free to disable the `dark-mode` resource pack.
+
+# Bushy trees
+The `Stay True` resource pack comes with bushy trees by default, but I am not a fan of them, so I ahve added a separate resource pack to disable them: `nobushy`, feel free to disable it if you want.
+
 # Map & Minimap
 This server uses Xaero's map & minimap combo.
 
