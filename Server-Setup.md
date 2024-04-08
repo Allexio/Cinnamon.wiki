@@ -40,8 +40,8 @@ services:
         function mt:settings/disable_c
         function mt:settings/low_prog
       MEMORY: "5G"
-      MODRINTH_PROJECT: allexio-create+
-      MODRINTH_VERSION: 1.0.0
+      MODRINTH_PROJECT: cinnamon
+      MODRINTH_VERSION: 2.0.4
       VANILLATWEAKS_SHARECODE: ilFuDN
     tty: true
     stdin_open: true
