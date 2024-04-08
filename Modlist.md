@@ -35,16 +35,12 @@ Format:
   - _Disabled the default `M` keybinding for muting so it doesn't conflict with the map. Feel free to rebind this as you want._
   - _Moved the default `V` keybinding for opening the voice mod config menu to `#` (UK keyboards) / `\` (US keyboards)._
   - _Lowered the default voice activation volume._
-- [pv-addon-soundphysics](https://modrinth.com/mod/pv-addon-soundphysics) ([kpids](https://modrinth.com/user/kpids)) makes the voice chat use the sound physics from [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered).
-  - _This can be disabled client side, I am fully aware some players do not like hearing reverb in caves and/or block sound occlusion._ 
 - [Sit](https://modrinth.com/mod/bl4cks-sit) ([bl4ckscor3](https://modrinth.com/user/bl4ckscor3)) allows you to sit on slabs.
 - [Music Maker Mod](https://modrinth.com/mod/music-maker-mod) ([xerca](https://modrinth.com/user/xerca)) adds musical instruments that can be manually played or fed user-creatable scores to play automatically. You can even plug in a keyboard to your computer and play the instruments directly.
 - [Joy of Painting](https://modrinth.com/mod/joy-of-painting) ([xerca](https://modrinth.com/user/xerca)) adds canvases that players can paint on. Share your creativity with others in brand new ways :)
 
 ## Sound
 
-- [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) ([henkelmax](https://modrinth.com/user/henkelmax)) adds sound reverb, blocks block sound.
-  - _There is currently a known issue where sound is not heard underwater._
 - [Presence Footsteps](https://modrinth.com/mod/presence-footsteps) ([Sollace](https://modrinth.com/user/Sollace)) better footsteps sounds that depend on what you walk on.
   - _Default volume lowered because it was drowning out other sounds. Can be modified client-side._
 
@@ -54,7 +50,6 @@ Format:
 - [Fabric Waystones](https://modrinth.com/mod/fwaystones) ([LordDeatHunter](https://modrinth.com/user/LordDeatHunter)) adds waystones to the game that allow you to teleport in between them.
   - _These are unbreakable and cannot be crafted._
   - _They cost a number of levels to teleport to stop people from abusing this system and instead creating comprehensive railway systems._
-- [Armourer's Workshop](https://modrinth.com/mod/armourers-workshop) ([SAGESSE-CN](https://modrinth.com/user/SAGESSE-CN)) lets users make custom armors.
 
 # World Generation / New Structures
 
@@ -71,6 +66,13 @@ Format:
 - [CTOV - Farmer Delight Compat](https://modrinth.com/datapack/ctov-farmers-delight-compat) ([ChoiceTheorem](https://modrinth.com/user/ChoiceTheorem)) compat patch so CTOV structures include some [Farmer's Delight](https://modrinth.com/mod/farmers-delight-fabric) plants.
 - [Repurposed Structures - Fabric](https://modrinth.com/mod/repurposed-structures-fabric) ([TelepathicGrunt](https://modrinth.com/user/TelepathicGrunt)) adds structures.
 - [Legacies and Legends](https://modrinth.com/mod/legacies-and-legends) ([Rebel459](https://modrinth.com/user/Rebel459)) adds structures, soundtracks, lore notes.
+- [Yung's](https://modrinth.com/user/YUNGNICKYOUNG) Better
+   - [Dungeons](https://modrinth.com/mod/yungs-better-dungeons)
+   - [Mineshafts](https://modrinth.com/mod/yungs-better-mineshafts)
+   - [Ocean Monuments](https://modrinth.com/mod/yungs-better-ocean-monuments)
+   - [Nether Fortresses](https://modrinth.com/mod/yungs-better-nether-fortresses)
+   - [Strongholds](https://modrinth.com/mod/yungs-better-strongholds)
+   - [Desert Temples](https://modrinth.com/mod/yungs-better-desert-temples)
 
 ## Worldgen
 
