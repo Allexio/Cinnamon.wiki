@@ -82,7 +82,8 @@ _Let's go through this line by line:_
     - Update (or remove) the whitelist
     - Change the modpack version (if needed)
 3. Make sure you are in the same directory as your file
-4. Run the following command: `docker compose up -d` (the -d is to run it in the background)
+4. Run the following command: `docker compose pull` - this will download all the needed files so that you can launch your server
+5. Run the following command: `docker compose up -d` (the -d is to run it in the background)
 
 ... and you should be good to go!
 
