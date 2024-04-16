@@ -56,7 +56,7 @@ If your machine could barely run Minecraft in the first place and/or you see you
 The default UI is in dark mode, if you prefer the old vanilla colours, feel free to disable the `dark-mode` resource pack.
 
 # Bushy trees
-The `Stay True` resource pack comes with bushy trees by default, but I am not a fan of them, so I ahve added a separate resource pack to disable them: `nobushy`, feel free to disable it if you want.
+The `Stay True` resource pack comes with bushy trees by default, but I am not a fan of them, so I have added a separate resource pack to disable them: `nobushy`, feel free to disable it if you want.
 
 # Map & Minimap
 This server uses Xaero's map & minimap combo.
@@ -69,6 +69,7 @@ Players:
 - Can access the full map by pressing `M`
 - Can re-enable the minimap in their mod options
 - Can re-enable entities in their mod options
+
 You can place waypoints either in the world or on the map by pressing `B`
 
 # Better F3
