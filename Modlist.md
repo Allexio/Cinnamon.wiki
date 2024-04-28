@@ -157,6 +157,7 @@ Format:
 
 # Graphical Additions
 
+- [Distant Horizons](https://modrinth.com/mod/distanthorizons) ([Jeseibel](https://modrinth.com/user/jeseibel)) lets you see stuff from super far away
 - [More Mobs](https://modrinth.com/datapack/more-mobs) ([Tschipcraft](https://modrinth.com/user/Tschipcraft)) adds custom head variants for common mobs. All immersive and cosmetic-only.
 - [Spawn Animations](https://modrinth.com/datapack/spawn-animations) ([Tschipcraft](https://modrinth.com/user/Tschipcraft)) adds cool mob spawn animations when they spawn. Imagine a zombie digging out of the dirt. 
 - [Glowing Torchflower](https://modrinth.com/mod/glowing-torchflower) ([NikitaCartes](https://modrinth.com/user/NikitaCartes)) makes **torch**flowers.... glow. (it's in the name, Mojang!)
