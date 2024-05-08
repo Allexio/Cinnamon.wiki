@@ -63,7 +63,7 @@ Format:
   - _These are unbreakable and cannot be crafted._
   - _They cost a number of levels to teleport to stop people from abusing this system and instead creating comprehensive railway systems._
 - [Pufferfish's Skills](https://modrinth.com/mod/skills) adds a whole new way to earn experience and earn skills to get progressively stronger and fight mightier foes
-
+  - _I did my best to balance skills and having people on my server available to test things out has really helped me make something special._
 # World Generation / New Structures
 
 ## Biomes
