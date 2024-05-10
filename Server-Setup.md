@@ -34,7 +34,6 @@ services:
       OPS: "[REPLACE WITH LIST OF OPS]" # update this or remove it if you do not want to manage OPs via the Dockerfile
       WHITELIST: "[REPLACE WITH LIST OF PLAYERS]" # update this or remove it if you want your server to be public
       RCON_CMDS_STARTUP: |
-        gamerule keepInventory true
         function mt:settings/enadis_sound
         function mt:settings/rare
         function mt:settings/disable_c
@@ -64,7 +63,6 @@ _Let's go through this line by line:_
 - `OPS: "[REPLACE WITH LIST OF OPS]"` - You can insert a list of OPS here, or remove the line entirely and simply add OPS in game through the `/op` command
 - `WHITELIST: [REPLACE WITH LIST OF WHITELISTED USERS]` - You can insert a list of players that will be allowed on your server here. Alternatively if you want to host a public server just remove this line.
 - `RCON_CMDS_STARTUP:` - Commands that must be run on server startup
-  - `gamerule keepInventory true` - This is so that the `Vanilla Refresh` soul links mechanic works
   - `function mt:settings/enadis_sound` - Disable the global sounds from legendary `Mine Treasure` chests
   - `function mt:settings/rare` - Make `Mine Treasure` chests spawn at the lowest chance
   - `function mt:settings/disable_c` - Disable `Mine Treasure` common chests (this is to avoid spam - even on lowest chance they are too common)
