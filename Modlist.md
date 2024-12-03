@@ -161,7 +161,7 @@ Format:
 - [More Mobs](https://modrinth.com/datapack/more-mobs) ([Tschipcraft](https://modrinth.com/user/Tschipcraft)) adds custom head variants for common mobs. All immersive and cosmetic-only.
 - [Spawn Animations](https://modrinth.com/datapack/spawn-animations) ([Tschipcraft](https://modrinth.com/user/Tschipcraft)) adds cool mob spawn animations when they spawn. Imagine a zombie digging out of the dirt. 
 - [Glowing Torchflower](https://modrinth.com/mod/glowing-torchflower) ([NikitaCartes](https://modrinth.com/user/NikitaCartes)) makes **torch**flowers.... glow. (it's in the name, Mojang!)
-- [Continuity](https://modrinth.com/datapack/continuity) ([tr7zw](https://modrinth.com/user/tr7zw)) makes some block textures "connect" when palced next to each other.
+- [Continuity](https://modrinth.com/datapack/continuity) ([tr7zw](https://modrinth.com/user/tr7zw)) makes some block textures "connect" when placed next to each other.
 - [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) ([tr7zw](https://modrinth.com/user/tr7zw)) adds some animations to make third-person point of view (or looking at other players) less weird and static.
 - [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) ([tr7zw](https://modrinth.com/user/tr7zw)) makes the second layer of minecraft skins a bit more 3D.
 - [Falling Leaves](https://modrinth.com/mod/fallingleaves) ([randommcsomethin](https://modrinth.com/user/randommcsomethin)) makes leaves fall from leaf blocks.
