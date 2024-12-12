@@ -90,8 +90,7 @@ _Let's go through this line by line:_
 **You can skip this section if you used the dockerfile with the commands included**
 
 When you run the server for the first time, I strongly recommend you:
-1. Use the `/gamerule keepinventory` command to enable [Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh)'s soul links feature
-2. Use the `/function mt:settings` command to:
-     - lower the amounts of `Mine Treasure` chests that spawn.
-     - completely remove common chests
-     - set the probability of finding a chest to the minimum value.
+Use the `/function mt:settings` command to:
+    - lower the amounts of `Mine Treasure` chests that spawn.
+    - completely remove common chests
+    - set the probability of finding a chest to the minimum value.
