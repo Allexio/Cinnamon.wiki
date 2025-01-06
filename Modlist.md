@@ -54,6 +54,7 @@ Format:
 
 - [Presence Footsteps](https://modrinth.com/mod/presence-footsteps) ([Sollace](https://modrinth.com/user/Sollace)) better footsteps sounds that depend on what you walk on.
   - _Default volume lowered because it was drowning out other sounds. Can be modified client-side._
+- [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) ([Henkelmax](https://modrinth.com/user/henkelmax)) real sound propagation with sound dampening/obstruction through blocks and in water.
 
 ## Extra functionality
 
