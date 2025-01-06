@@ -49,6 +49,7 @@ Format:
 - [Wizards](https://modrinth.com/mod/wizards) ([ZsoltMolnarrr](https://modrinth.com/user/ZsoltMolnarrr)) adds wizard style spells and items
 - [Paladins & Priests](https://modrinth.com/mod/paladins-and-priests) ([ZsoltMolnarrr](https://modrinth.com/user/ZsoltMolnarrr)) adds paladin & priest style spells and items
 - [Archers](https://modrinth.com/mod/archers) ([ZsoltMolnarrr](https://modrinth.com/user/ZsoltMolnarrr)) adds brand new weapons, items and mechanics related to archery
+- [You're in Grave Danger](https://modrinth.com/mod/yigd) ([Bin-ry](https://modrinth.com/user/b1n-ry)) adds gravestones where you die to collect your items. Is not destroyed by lava or when falling into void.
 
 ## Sound
 
@@ -63,8 +64,8 @@ Format:
 - [Fabric Waystones](https://modrinth.com/mod/fwaystones) ([LordDeatHunter](https://modrinth.com/user/LordDeatHunter)) adds waystones to the game that allow you to teleport in between them.
   - _These are unbreakable and cannot be crafted._
   - _They cost a number of levels to teleport to stop people from abusing this system and instead creating comprehensive railway systems._
-- [Pufferfish's Skills](https://modrinth.com/mod/skills) adds a whole new way to earn experience and earn skills to get progressively stronger and fight mightier foes
-  - _I did my best to balance skills and having people on my server available to test things out has really helped me make something special._
+- [Cinnamon Skills](https://modrinth.com/mod/cinnamon-skills) ([Allexio](https://modrinth.com/user/Allexio)) uses [Pufferfish's Skills](https://modrinth.com/mod/skills) to add a whole new way to earn experience and earn skills to get progressively stronger and fight mightier foes
+
 # World Generation / New Structures
 
 ## Biomes
@@ -134,7 +135,6 @@ Format:
 - [Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh) ([limesplatus](https://modrinth.com/user/limesplatus)) includes a bunch of vanilla+ QoL additions.
   - _Sitting is disabled to avoid conflicts with [Carry On](https://modrinth.com/mod/carry-on)_.
   - _Entity HP indicator disabled because it was too obnoxious._
-  - _Soul Links are NOT enabled by default but I recommend you enable them!!_
 - [Carry On](https://modrinth.com/mod/carry-on) ([Tschipp](https://modrinth.com/user/Tschipp)) allows you to carry objects by holding your crouch key and then right-clicking.
   - _Spawners can not be moved for balancing reasons._
 - [Better Mount HUD](https://modrinth.com/mod/better-mount-hud) ([Lortseam](https://modrinth.com/user/Lortseam))
@@ -143,6 +143,8 @@ Format:
 - [Better Statistics Screen](https://modrinth.com/mod/better-stats) ([TheCSDev](https://modrinth.com/user/TheCSDev))
 - [Jade](https://modrinth.com/mod/jade) ([Snownee](https://modrinth.com/user/Snownee)) tells you what the hell you're looking at. Also more information than you would otherwise know.
 - [Better Ping Display [Fabric]](https://modrinth.com/mod/better-ping-display-fabric) ([vladmarica](https://modrinth.com/user/vladmarica)) adds a numerical ping indicator for players in the tab menu.
+- [modmenu](https://modrinth.com/mod/modmenu) ([Prospector](https://modrinth.com/user/Prospector)) allows clients to easily configure their mods.
+- 
 
 # Performance
 
@@ -173,8 +175,14 @@ Format:
 - [cat_jam](https://modrinth.com/mod/cat_jam) ([shmove](https://modrinth.com/user/shmove)) makes cats nod their head to the music of jukeboxes.
 - [FootprintParticle](https://modrinth.com/mod/footprintparticle) ([Rivmun](https://modrinth.com/user/Rivmun)) adds footprint particles when you walk on stuff.
 
+# General Interface additions
+
+
+
 # Modding Utilities / Libraries
+
 Don't ask me what any of these do. They're most likely here because they're needed for other things.
+
 - [Appleskin](https://modrinth.com/mod/appleskin) ([Squeek502](https://modrinth.com/user/squeek502))
 - [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) ([modmuss50](https://modrinth.com/user/modmuss50))
 - [Fabric API](https://modrinth.com/mod/fabric-api) ([modmuss50](https://modrinth.com/user/modmuss50)) is the thing we all need to run fabric mods.
@@ -186,9 +194,12 @@ Don't ask me what any of these do. They're most likely here because they're need
 - [Architectury API](https://modrinth.com/mod/architectury-api)
 - [Searchables](https://modrinth.com/mod/searchables) ([jaredlll08](https://modrinth.com/user/jaredlll08))
 - [Controlling](https://modrinth.com/mod/controlling) ([jaredlll08](https://modrinth.com/user/jaredlll08))
-- [modmenu](https://modrinth.com/mod/modmenu) ([Prospector](https://modrinth.com/user/Prospector)) allows clients to easily configure their mods.
 - [Patchouli](https://modrinth.com/mod/patchouli) ([Vazkii](https://modrinth.com/user/Vazkii)) allows mod authors to write up custom books with mod tutorials.
 - [Cloth Config API](https://modrinth.com/mod/cloth-config) ([Shedaniel](https://modrinth.com/user/shedaniel))
 - [libIPN](https://modrinth.com/mod/libipn) ([blackd](https://modrinth.com/user/blackd)) is needed for [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next).
+- [Pufferfish's Skills](https://modrinth.com/mod/skills) ([pufferfish](https://modrinth.com/user/Pufferfish)) is needed for everything to do with the skill system (really cool stuff, go check it out).
+- [Pufferfish's Attributes](https://modrinth.com/mod/attributes) ([pufferfish](https://modrinth.com/user/Pufferfish)) adds a bunch of attributes to use with my custom skill tree
+- [Modular Item API](https://modrinth.com/mod/modular-item-api) adds attributes to use with my custom skill tree
+- [Zenith Attributes](https://modrinth.com/mod/zenith-attributes) adds attributes to use with my custom skill tree
 
 Thanks for using the modpack !
