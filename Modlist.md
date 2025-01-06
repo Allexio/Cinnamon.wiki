@@ -12,7 +12,7 @@ Format:
 - [Create Fabric](https://modrinth.com/mod/create-fabric) ([tropheusj](https://modrinth.com/user/tropheusj)) is the fabric port of the [Create](https://modrinth.com/mod/create) mod we all know and love.
 - [Create Slice & Dice](https://modrinth.com/mod/slice-and-dice) ([Possible_Triangle](https://modrinth.com/user/possible_triangle)) adds a way to make [Farmer's Delight](https://modrinth.com/mod/farmers-delight-fabric) recipes with [Create](https://modrinth.com/mod/create-fabric) automation. Also sprinklers.
 - [Create: Steam 'n' Rails](https://modrinth.com/mod/create-steam-n-rails) ([IThundxr](https://modrinth.com/user/IThundxr)) adds a cool new monorail system and many other enhancements to the [Create](https://modrinth.com/mod/create-fabric) rail system.
-- [Create Enchantment Industry Fabric](https://modrinth.com/mod/create-enchantment-industry-fabric) ([MarbleGateKeeper](https://modrinth.com/user/MarbleGateKeeper))
+- [Create Enchantment Industry Fabric](https://modrinth.com/mod/create-enchantment-industry-fabric) ([MarbleGateKeeper](https://modrinth.com/user/MarbleGateKeeper)) allows you to store XP for later use and craft enchantments.
 
 ## Storage
 
